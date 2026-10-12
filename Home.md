@@ -4,6 +4,10 @@
 
 Kontexte is an experimental authoring and integration framework for role-based, interdisciplinary experiences. It is intentionally **not** another workflow engine, school management platform, or official Québec curriculum.
 
+## Release 0.4: executable local Studio
+
+Open [Local Scenario Studio](Local-Scenario-Studio) for an interactive teacher-only rehearsal of all 60 localized frames, solo/duo exercises, fictional accounting and demonstration evidence. The [Orgo Synthetic Workflow](Orgo-Synthetic-Workflow) defines what can be validated by the real Orgo injector. Neither surface is a production classroom application.
+
 ## Start here
 
 | If you want to… | Read |
@@ -23,7 +27,7 @@ Kontexte is an experimental authoring and integration framework for role-based, 
 
 ## Version map
 
-- **Python package / base prototype `0.1.0`:** 38 roles; 11 mission definitions; HTML previews and local utilities.
+- **Python package / local Studio `0.4.0`:** 38 roles; 11 mission definitions; HTML previews and local utilities.
 - **Culturally neutral catalogue `0.2.0`:** 60 concise problem frames in ten families, explicitly marked as **non-executable scenario ideas**.
 - **Québec Grade 3 overlay `0.3.0`:** 60 localized overlays, 83 internal candidate objectives, a suggested 36-week plan and 34 micro-situations. Not a verified Grade 3 curriculum.
 

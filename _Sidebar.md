@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Local Scenario Studio](Local-Scenario-Studio)
 - [Core Concepts](Core-Concepts)
 - [Architecture](Architecture)
 
@@ -18,6 +19,7 @@
 
 - [Québec Grade 3](Quebec-Grade-3)
 - [Orgo Integration](Orgo-Integration)
+- [Orgo Synthetic Workflow](Orgo-Synthetic-Workflow)
 - [Ekole and Evidence](Ekole-Curriculum-and-Evidence)
 - [Klownkoins](Klownkoins)
 
