@@ -1,5 +1,12 @@
 # Architecture
 
+## Snapshot contract reference
+
+[Contract shapes in the snapshot](Snapshot-Contract-Reference). Design and preview shapes, not Orgo runtime authorization.
+
+**Snapshot references:** `schemas/qc3-b5-plan-enseignant.schema.json`, `schemas/qc3-b5-preview-eleve.schema.json`, `schemas/mission.v1.schema.json`, `schemas/role.v1.schema.json`.
+
+
 ## One orchestrator, multiple domain lenses
 
 The principal architecture decision is **ADR-001: Orgo is the sole orchestrator**. Kontexte must not create its own mission state machine or parallel task lifecycle.

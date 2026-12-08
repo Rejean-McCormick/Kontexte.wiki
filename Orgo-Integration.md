@@ -1,5 +1,11 @@
 # Orgo Integration
 
+## Actual handoff observed in the supplied snapshot
+
+Kontexte exports a private synthetic preview only. The actual Kompose/Akor checks preserve step order, roles and initial dependencies; Akor P3 binds raw intent bytes, while Orgo P2 produces `REVIEW_ONLY` after checking the synthetic scope report. The V11 harness confirms seven of 17 designs can reach that plan with a simulated Worlds report. The external Orgo_Worlds repository is not available, and no `apply` or operational authorization was exercised. See [Tandem Teacher Preview Export](Tandem-Teacher-Preview-Export).
+
+> **December 7, 2026 update:** Kontexte 0.4 owns scenario definitions; its synthetic teacher preview export never creates operational Orgo state. See [Tandem Teacher Preview Export](Tandem-Teacher-Preview-Export). Dated evidence below retains its original scope.
+
 **Orgo is the single source of operational truth.** Kontexte defines situations and integration intent; it must not maintain a competing Case, Task, Signal or Workflow state machine.
 
 ## What you can test now

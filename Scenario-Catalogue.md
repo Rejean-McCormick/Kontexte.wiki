@@ -1,5 +1,9 @@
 # Scenario Catalogue — 60 Neutral Frames
 
+## Export readiness is separate from catalogue membership
+
+The snapshot contains 17 mission files / 92 steps. The P1 exporter accepted only the seven designs with the explicit private/no-real-spending/no-real-tax guarantees (63 steps); ten historical missions (29 steps) were denied. This observed result concerns export readiness, not pedagogical quality or authorization. See [Tandem Teacher Preview Export](Tandem-Teacher-Preview-Export) for the per-mission matrix.
+
 Kontexte v0.2 contains **60 culturally neutral scenario seeds** in `data/trames/catalogue-neutral-v0.2.json`. The source is a French-Canadian JSON record with the format identifier `kontexte.catalogue-trames/1` and status `idees_de_scenarios_non_executables` — literally, **non-executable scenario ideas**.
 
 ## Why minimal frames?
@@ -52,3 +56,22 @@ Do **not** attach specific laws, religions, foods, dates, languages or curricula
 6. Have Ekole collect and validate educational evidence.
 
 The existing v0.3 overlay is **data and documentation**; a generalized runtime resolver and full Orgo compiler remain planned. See [Cultural Localization](Cultural-Localization) and [Roadmap and Limitations](Roadmap-and-Limitations).
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Technical mapping candidates; no automatic learning evidence.
+
+### Revue pédagogique — lot 2
+
+Le catalogue des 202 Kristals est **interne et expérimental**, pas un équivalent certifié du Programme de formation de l'école québécoise.
+
+La banque possède maintenant **55 correspondances candidates vérifiées techniquement**, entre 7 missions et des Kristals existants. Elles ne changent pas `steps[].curriculum_ids`, donc Ékole ne reçoit aucune nouvelle preuve d'apprentissage automatiquement.
+
+- Consulter `integrations/ekole/REVUE_PEDAGOGIQUE_55_CANDIDATS.csv` pour décider, étape par étape, si la proposition convient; fournir un critère observable par discipline.
+- Le registre JSON contient le hash SHA-256 de la consigne et la version de mission; toute retouche à une consigne invalide le registre jusqu'à régénération et nouvelle revue.
+- L'approbation future doit être versionnée et liée à un enseignant habilité; elle ne doit pas être inférée d'un test automatique.
+- Les 10 missions historiques sans `safety.real_spending:false`, `safety.real_taxes:false`, `safety.publication_default:private` sont dans `integrations/ekole/securite-missions-historiques-a-revoir.json`. Leur aperçu Tandem reste bloqué. Réviser séparément la sécurité de chacune avant de changer les propriétés.
+
+Vérification : `python -m kontexte.curriculum_candidates --json` avec `PYTHONPATH=src`.
+
+Source du dépôt : `docs/banque-worlds/REVUE_PEDAGOGIQUE_ET_SECURITE_LOT2.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

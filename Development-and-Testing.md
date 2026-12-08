@@ -1,5 +1,9 @@
 # Development and Testing
 
+## Snapshot rerun — 2026-12-08
+
+`PYTHONPATH=src python -m pytest -q` in a disposable Linux copy: 96 tests passed and 51 subtests passed. In a separate cross-repo harness, seven designs passed the export and owner checks, ten were rejected before export by the explicit safety gate. See [Tandem Teacher Preview Export](Tandem-Teacher-Preview-Export); no real Worlds or classroom runtime was exercised.
+
 Kontexte's core is a small Python package (Python **3.10+**) with JSON content, local HTML generation and command-line tools. It is intentionally decoupled from running Orgo/Ekole services for offline authoring and synthetic verification.
 
 ## Directory guide

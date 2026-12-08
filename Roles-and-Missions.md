@@ -58,3 +58,24 @@ Current mission files largely meet the first description only. The current Orgo 
 - Gate real spending, food, movement, media and physical setups behind an authorized educator.
 
 See [Witch Celebration Walkthrough](Witch-Celebration-Walkthrough), [Adaptive Participation](Adaptive-Participation), and [Development and Testing](Development-and-Testing).
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Target model; not an assertion of server execution.
+
+### Trame universelle d'une mission (état indépendant du rôle)
+
+1. **Appel / enjeu** — besoin concret, destinataire et sens social.
+2. **Tension calibrée** — manque, contrainte, contradiction, délai raisonnable; marche franchissable.
+3. **Choix de rôle** — facultatif, réversible, apparence non révélatrice du profil.
+4. **Préparation** — lecture, plan, outils, informations/indices réservés aux bons destinataires.
+5. **Production** — artefact concret, texte, calcul, construction, présentation.
+6. **Rencontre** — demander aide, aider d'abord le camarade si son mandat le requiert, remettre une information ou un objet.
+7. **Coopération** — équipe ou binôme, les compétences sont complémentaires.
+8. **Vérification** — critères séparés par compétence; validation de l'état logistique distincte du résultat scolaire.
+9. **Conséquence** — argent fictif, événement, nouveau besoin, quête conditionnelle; transition idempotente.
+10. **Bilan et trace** — réflexion, rapport de preuve, publication opt-in d'un média.
+
+Une mission peut commencer à l'étape 5 si la situation le justifie; ce n'est **pas** un parcours rigide de 10 écrans. Des branches et des retours sont normaux.
+
+Source du dépôt : `docs/ekole-orgo/03_FRAME_UNIVERSEL_ROLES_ET_MISSIONS.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

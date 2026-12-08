@@ -40,3 +40,13 @@ The same non-disclosure principle applies to hidden puzzle clues and answer keys
 Any physical handoff, visit to another class, furniture movement, workshop tool, food sharing or media capture needs real educator oversight and locally approved policies. The software must never pretend to monitor a child's real-world position or safety automatically.
 
 Read [Orgo Integration](Orgo-Integration) and [Governance and Licensing](Governance-and-Licensing).
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Target privacy invariant; enforcement remains owner-controlled.
+
+### Principe central : refus = absence de données publiques
+
+Un « voile de confidentialité » **n'est pas** un flou CSS sur une photo déjà téléchargée. Si un refus, une absence d'autorisation ou un retrait s'applique, le service public ne doit recevoir **ni le média source, ni miniature reconnaissable, ni tag révélateur, ni lien direct**. Les contrôles sont côté serveur/publicateur/stockage; le navigateur affiche seulement un emplacement neutre facultatif.
+
+Source du dépôt : `docs/ekole-orgo/06_MEDIAS_IDENTITE_CONFIDENTIALITE.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

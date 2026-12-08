@@ -1,5 +1,7 @@
 # Ekole Curriculum and Learning Evidence
 
+> **December 7, 2026 update:** Kontexte 0.4 owns scenario definitions; its synthetic teacher preview export never creates operational Orgo state. See [Tandem Teacher Preview Export](Tandem-Teacher-Preview-Export). Dated evidence below retains its original scope.
+
 The Québec school framework is used here primarily as a **reference and evidence register**. It should show educators exactly which targets were encountered, practiced, demonstrated, and reviewed during an interdisciplinary mission, even when the learner's activity did not follow a subject-by-subject timetable.
 
 ## What is in the repository

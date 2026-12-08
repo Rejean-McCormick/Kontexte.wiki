@@ -1,5 +1,13 @@
 # Kontexte Wiki
 
+> **December 7, 2026 snapshot update.** Kontexte 0.4 owns scenario definitions; its synthetic teacher preview export never creates operational Orgo state.
+
+- [Tandem Teacher Preview Export](Tandem-Teacher-Preview-Export)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+**Code snapshot status (October 27, 2026):** Version 0.4 includes local teacher-only Studio and a synthetic Tandem P1 handoff; it neither dispatches Orgo tasks nor authorizes classroom usage. See [Source-verified code status — October 27, 2026](Code-Status-2026-10-27) for source evidence and limitations.
+
+
 **Design reusable situations. Adapt them to cultures and learners. Let Orgo orchestrate the work, and let Ekole document the learning.**
 
 Kontexte is an experimental authoring and integration framework for role-based, interdisciplinary experiences. It is intentionally **not** another workflow engine, school management platform, or official Québec curriculum.
@@ -48,3 +56,7 @@ An individual activity and a school-wide event use the **same Orgo orchestration
 The current repository contains demonstrations and design records only. It has **no authenticated classroom system, no production media gallery and no permission to publish children's records**. Do not use the static site generator to distribute teacher answers or real multi-user secrets.
 
 For implementation and wiki-publication instructions, see [Development and Testing](Development-and-Testing) and [Publishing the Wiki](Publishing-the-Wiki).
+
+## Contrôle des intégrations (27 octobre 2026)
+
+Voir [[Integration-Verification-2026-10-27]] pour les versions et frontières des dépôts satellites, avec preuves et limites.

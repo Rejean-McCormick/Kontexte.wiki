@@ -1,5 +1,22 @@
 # Local Scenario Studio (Kontexte 0.4)
 
+## Studio output and the Tandem boundary
+
+Kontexte owns scenario, role frames, fictional context, fragments and pedagogical candidates. Studio is a local rehearsal surface. `ekole-tandem-preview` exports only a `synthetic: true` mission in `ekole.tandem-teacher-preview/1.0`. Tenant, World and release UUIDs in the demonstration are fictitious; role references are educational, not permissions.
+
+The preview excludes real identities, grades, media, private clues and payments. `ready` and `waiting` are plan indicators. The Orgo runtime must independently verify teacher identity, release, workflow and assignment before releasing fragments. No command in the documented P1 flow calls injector `apply`. Printed cards are another projection, never a second mission state. A completed task does not prove learning mastery. See [Tandem Teacher Preview Export](Tandem-Teacher-Preview-Export).
+
+### Snapshot code landmarks (static review)
+
+- `src/kontexte/studio.py` — `valid_loopback_host`, `catalogue_for_studio`, `exercise_check`, `dispatch`
+- `src/kontexte/tandem.py` — `build_teacher_preview`
+- `src/kontexte/kidaxion_cards.py` — `project_cards`, `main`
+- `src/kontexte/evidence.py` — `validate_event`, `init_db`, `record`, `list_events`
+- `tests/test_studio.py` — `StudioTest`
+- `tests/test_tandem_ekole_handoff.py` — `TandemExportTest`
+
+Owner documentation: `docs/ARCHITECTURE.md`, `docs/ekole-orgo/TANDEM_P1_EKOLE_PREVIEW_EXPORT.md`. Test files are present in the snapshot; their execution was not repeated for this wiki review.
+
 The Studio is a **teacher/developer rehearsal tool running on localhost**, not an authenticated classroom website and not an Orgo replacement.
 
 ## Launch

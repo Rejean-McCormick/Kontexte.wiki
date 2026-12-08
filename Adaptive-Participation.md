@@ -36,3 +36,23 @@ The same *story* and social identity can be maintained for each path; the learni
 ## Safeguards
 
 Avoid diagnosis labels, automated disability inference, public ability ranking, and rewards that deny essential learning resources. Always provide educator oversight for movement, food, equipment and social contact. Real accessibility quality requires trials with learners and educators; a JSON field alone is not an accommodation.
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Target model; no inference of learner abilities.
+
+### Adaptation privée à profils de besoins variés
+
+Le profil n'est **pas une catégorie médicale ni un classement public**. Décrire les réglages utiles par tâche : longueur de consigne, supports visuels, oral/écrit/manipulation, pauses, nombre de variables, temps, décomposition, indices, outil d'assistance, choix de difficulté, transfert demandé.
+
+| Paramètre | Accès guidé | Parcours courant | Approfondissement |
+| --- | --- | --- | --- |
+| Visuel public | même rôle et même intrigue | même rôle et même intrigue | même rôle et même intrigue |
+| Lecture | phrases courtes, audio disponible | texte standard | documents à comparer |
+| Calcul | petits nombres, matériel, décomposition | opérations adaptées à l'objectif | contrainte supplémentaire, justification |
+| Interaction | binôme aidé / messager de substitution | échange A/B | négociation d'alternatives |
+| Preuve | capacité réellement observable, soutien décrit | autonomie mesurée | transfert explicite |
+
+Aucune récompense ou récit collectif ne doit révéler quel enfant a reçu quelle adaptation. **Même mission visible ≠ certification du même niveau de maîtrise.** Éviter la vitesse imposée et le concours de perfection comme condition d'accès à une activité essentielle.
+
+Source du dépôt : `docs/ekole-orgo/03_FRAME_UNIVERSEL_ROLES_ET_MISSIONS.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).
