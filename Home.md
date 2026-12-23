@@ -1,5 +1,11 @@
 # Kontexte Wiki
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** Source review confirms the B5 scenario mapping and static projections, now including a bounded local Wormhole navigation affordance.
+>
+> **Version/scope: ** 0.4.0 (local Scenario Studio). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **December 7, 2026 snapshot update.** Kontexte 0.4 owns scenario definitions; its synthetic teacher preview export never creates operational Orgo state.
 
 - [Tandem Teacher Preview Export](Tandem-Teacher-Preview-Export)

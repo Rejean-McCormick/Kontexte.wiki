@@ -1,5 +1,9 @@
 # HTML, CSS Themes and Languages
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The static HTML projector accepts an explicitly supplied fragment authorization context and does not manage mission state; the current rendering adds the local Wormhole mark with a separate tab and no authority transfer. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 Kontexte's role layer is **similar to a CSS skin**, but it also carries language, objects, role-specific tasks, and narrative perspective. The aim is to render a controlled HTML experience from semantic fields instead of letting a generative model invent every page independently at runtime.
 
 ## Implemented renderer

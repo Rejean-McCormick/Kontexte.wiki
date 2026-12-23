@@ -1,5 +1,9 @@
 # Roadmap and Limitations
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The CLI continues to expose static projections, audit/pilot and synthetic handoff paths. The studio remains teacher-only, not an authenticated classroom system. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## October 27, 2026 — source-verified update
 
 The older sections below are retained for context; read the current code-backed checkpoint: [Source-verified code status — October 27, 2026](Code-Status-2026-10-27).

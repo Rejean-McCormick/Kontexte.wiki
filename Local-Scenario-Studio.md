@@ -1,5 +1,9 @@
 # Local Scenario Studio (Kontexte 0.4)
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The B5 audit/pilot retains the Quebec Grade 3 bakery mapping, role perspectives and source identifiers. A scenario is not an operational task or a verified curriculum result. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Studio output and the Tandem boundary
 
 Kontexte owns scenario, role frames, fictional context, fragments and pedagogical candidates. Studio is a local rehearsal surface. `ekole-tandem-preview` exports only a `synthetic: true` mission in `ekole.tandem-teacher-preview/1.0`. Tenant, World and release UUIDs in the demonstration are fictitious; role references are educational, not permissions.
